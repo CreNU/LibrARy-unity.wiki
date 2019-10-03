@@ -1,8 +1,5 @@
-Welcome to the librARy-unity wiki!
-
-# TargetObj.cs
 ## 상수 (constants)
-- **float BlockHeight**
+- **public const float BlockHeight**
 
 책장 한 칸의 **아래 프레임 윗면**부터 **위 프레임 아랫면**까지의 길이입니다.
 
@@ -12,7 +9,7 @@ Welcome to the librARy-unity wiki!
 
 <br>
 
-- **float BlockWidth**
+- **public const float BlockWidth**
 
 책장 한 칸의 **왼쪽 프레임 오른쪽면**부터 **오른쪽 프레임 오른쪽면**까지의 길이입니다.
 
@@ -22,7 +19,7 @@ Welcome to the librARy-unity wiki!
 
 <br>
 
-- **float BlockDepth**
+- **public const float BlockDepth**
 
 책장 두께의 1/4 값입니다.
 
@@ -32,21 +29,21 @@ Welcome to the librARy-unity wiki!
 
 <br>
 
-- **float Pivotx**
-- **float Pivoty**
-- **float Pivotz**
+- **public const float Pivotx**
+- **public const float Pivoty**
+- **public const float Pivotz**
 
 <br>
 
-- **int Left**
+- **public const int Left**
 
-책장의 왼쪽을 나타냅니다. 1 값을 갖습니다.
+QR코드를 바라볼 때 책장의 왼쪽을 나타냅니다. 1 값을 갖습니다.
 
 <br>
 
-- **int Right**
+- **public const int Right**
 
-책장의 왼쪽을 나타냅니다. 2 값을 갖습니다.
+QR코드를 바라볼 때 책장의 왼쪽을 나타냅니다. 2 값을 갖습니다.
 
 <br>
 
