@@ -33,6 +33,8 @@
 - **public const float Pivoty**
 - **public const float Pivotz**
 
+기준점의 좌표값들입니다. 나타낼 수 있는 책장을 늘릴 때 배열 등으로 변경될 수 있습니다.
+
 <br>
 
 - **public const int Left**
